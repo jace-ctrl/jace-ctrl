@@ -18,4 +18,4 @@ Student software developer at EPIC Campus, learning by building with Python and 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ## 📊 GitHub stats
-![Jace's GitHub stats](https://github-readme-stats.vercel.app/api?username=jace-ctrl&show_icons=true)
+![Jace's GitHub streak](https://streak-stats.demolab.com/?user=jace-ctrl&theme=dark)
