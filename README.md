@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Jace 👋
 
-<!--
-**jace-ctrl/jace-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student software developer at EPIC Campus, learning by building with Python and Raspberry Pi.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+- **minecraft-2d**: a 2D Minecraft-inspired game written in Python
+- My Pi's and Python final project, using Raspberry Pi sensors
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 What I'm learning
+- Python: variables, functions, if statements, loops, objects and recursion
+- Linux and the terminal
+- Raspberry Pi hardware: LEDs, sensors and displays
+
+## 🛠️ Tech I use
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+## 📊 GitHub stats
+![Jace's GitHub stats](https://github-readme-stats.vercel.app/api?username=jace-ctrl&show_icons=true)
