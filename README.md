@@ -4,12 +4,12 @@ Student software developer at EPIC Campus, learning by building with Python and 
 
 ## 🔭 What I'm working on
 - **minecraft-2d**: a 2D Minecraft-inspired game written in Python
-- My Pi's and Python final project, using Raspberry Pi sensors
+- **theater-software**: a theater software to control lights and cues in a theater
 
 ## 🌱 What I'm learning
 - Python: variables, functions, if statements, loops, objects and recursion
 - Linux and the terminal
-- Raspberry Pi hardware: LEDs, sensors and displays
+- Raspberry Pi hardware: LEDs, sensors, cameras, audio and displays
 
 ## 🛠️ Tech I use
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
